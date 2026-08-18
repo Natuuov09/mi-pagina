@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Cita | Clínica Dental Sonrisas Limpias</title>
+   
+</head>
+<body>
+    <header>
+        <div class="logo"> Sonrisas Limpias</div>
+        <nav>
+            <a href="principal.html">Inicio</a>
+            <a href="citas.html">Solicitar cita</a>
+            <a href="index.html">Cerrar sesión</a>
+        </nav>
+    </header>
+
+    <section class="pagina-citas">
+        <div class="formulario-citas">
+            <h2>Solicitar Cita</h2>
+            <form id="formularioCitas">
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre Completo: *</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Ej: Brownie Blue"
+                        required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="edad">Edad: *</label>
+                    <input
+                        type="number"
+                        id="edad"
+                        placeholder="Ej: 16"
+                        required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="telefono">Número de Teléfono: *</label>
+                    <input
+                        type="tel"
+                        id="telefono"
+                        placeholder="Ej: 67676767"
+                        required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="correo">Correo Electrónico: *</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        placeholder="Ej: brownie@gmail.com"
+                        required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="fecha">Fecha de la Cita: *</label>
+                    <input
+                        type="date" id="fecha" required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="tipoConsulta">Tipo de Consulta: *</label>
+                    <select id="tipoConsulta" required>
+                        <option value="">-- Seleccione un tipo de consulta --</option>
+                        <option value="Limpieza Dental">Limpieza Dental</option>
+                        <option value="Tratamiento de Conducto">Tratamiento de Conducto</option>
+                        <option value="Blanqueamiento Dental">Blanqueamiento Dental</option>
+                        <option value="Ortodoncia">Ortodoncia</option>
+                        <option value="Consulta General">Consulta General</option>
+                    </select>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="observaciones">Observaciones:</label>
+                    <textarea
+                        id="observaciones"
+                        placeholder="Escriba cualquier observación o comentario adicional..."></textarea>
+                </div>
+
+                <button type="submit">Solicitar cita</button>
+                <p id="mensaje"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 - Clínica Dental Sonrisas Limpias
+    </footer>
+ <style>
+        * {                         
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e8f5f8, #f1f7a1);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #bc0871, #ba124a);
+            color: white;
+            padding: 15px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: #f7a1c2;
+            text-decoration: underline;
+        }
+
+        .pagina-citas {
+            padding: 40px 20px;
+        }
+
+        .formulario-citas {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .formulario-citas h2 {
+            text-align: center;
+            color: #ba127a;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .grupo-formulario {
+            margin-bottom: 20px;
+        }
+
+        .grupo-formulario label {
+            display: block;
+            margin-bottom: 8px;
+            color: #ba1298;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        input[type="date"]:focus,
+        input[type="number"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #ba129b;
+            box-shadow: 0 0 5px rgba(186, 18, 147, 0.312);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button[type="submit"] {
+            width: 100%;
+            background: #ba1271;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        button[type="submit"]:hover {
+            background: #bc086b;
+            transform: scale(1.02);
+        }
+
+        #mensaje {
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .mensaje-error {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .mensaje-exito {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #bc089b, #ba1293);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+    </style>
+    <script>
+        const formularioCitas = document.getElementById('formularioCitas');
+        const nombre = document.getElementById('nombre');
+        const edad = document.getElementById('edad');
+        const telefono = document.getElementById('telefono');
+        const correo = document.getElementById('correo');
+        const fecha = document.getElementById('fecha');
+        const tipoConsulta = document.getElementById('tipoConsulta');
+        const observaciones = document.getElementById('observaciones');
+
+        formularioCitas.addEventListener('submit', function(e) {
+            e.preventDefault();
+            let nombre = nombre.value.trim();
+            let telefono = telefono.value.trim();
+            let correo = correo.value.trim();
+
+            if (nombre === "" || telefono === "" || correo === "") {
+                document.getElementById('mensaje').style.color = "red";
+                document.getElementById('mensaje').innerHTML = "Por favor, complete todos los campos requeridos.";
+                return;
+            }
+
+
+        });
+    </script>
+</body>
+</html>

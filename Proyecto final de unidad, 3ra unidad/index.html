@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Clínica Dental Sonrisas Limpias</title>
+   
+</head>
+<body>
+    <section class="pagina-login">
+        <div class="contenedor-login">
+            <div class="logo">Sonrisas Limpias</div>
+            <h2>Bienvenido</h2>
+            <p>La clínica No.1 en atención dental en Guatemala</p>
+            
+            <form id="formulario">
+                <input
+                    type="text" id="usuario" placeholder="Ingrese su usuario" required>
+                
+                <input
+                    type="password" id="contraseña" placeholder="Ingrese su contraseña" required>
+                
+                <button type="submit">Iniciar sesión</button>
+                <p id="mensaje"></p>
+            </form>
+        </div>
+    </section>
+    <style>
+ * {                         
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f8e8f2, #f7a1d0);
+            color: #612f48;
+            min-height: 100vh;
+        }
+
+        .pagina-login {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .contenedor-login {
+            background: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #3f4b61;
+            font-weight: bold;
+        }
+
+        .contenedor-login h2 {
+            color: #ba126e;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .contenedor-login p {
+            color: #7d7373;
+            margin-bottom: 30px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            outline: none;
+            border-color: #ba1277;
+            box-shadow: 0 0 5px rgba(143, 6, 61, 0.3);
+        }
+
+        button[type="submit"] {
+            width: 100%;
+            background: #ba128a;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        button[type="submit"]:hover {
+            background: #bc0892;
+            transform: scale(1.02);
+        }
+
+        #mensaje {
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+            color: rgb(255, 0, 170);
+        }
+        </style>
+    <script>
+        const formulario = document.getElementById('formulario');
+        const mensaje = document.getElementById('mensaje');
+        const usuario = document.getElementById('usuario');
+        const contraseña = document.getElementById('contraseña');
+
+        formulario.addEventListener('submit', function(e) {
+            e.preventDefault();
+            let usuarioVal = usuario.value.trim();
+            let contraseñaVal = contraseña.value.trim();
+
+            if (usuarioVal === "" || contraseñaVal === "") {
+                mensaje.style.color = "red";
+                mensaje.innerHTML = " Por favor, complete ambos campos.";
+                return;
+            }
+
+
+            window.location.href = "principal.html";
+        });
+    </script>
+</body>
+</html>
